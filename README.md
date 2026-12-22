@@ -9,6 +9,6 @@ For Examples:-
 4.Co-curricular Activites
 5.ExtraCurricular Activites
 6.Attending seminar and workshops
-7.Managing personal and academic tasks
+7.Managing personal and academic tasks.
 
 Through this practical, we will learn how to manage student activites, divide tasks among team members and use GitHub for teamwork, collaboration and version control.
